@@ -16,6 +16,8 @@ export const getCount = async (req, res, next) => {
       count: {
         count: req.count.count,
         maxCount: req.count.maxCount,
+        itemCount: req.count.itemCount,
+        maxItemCount: req.count.maxItemCount,
         resetDate: req.count.resetDate,
       },
     });
